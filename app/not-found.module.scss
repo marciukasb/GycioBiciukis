@@ -9,8 +9,68 @@
   }
 }
 
-.logo {
-  transform: rotate(-8deg);
+.scene {
+  position: relative;
+  width: 240px;
+  height: 160px;
+}
+
+.tornado {
+  position: absolute;
+  left: 20px;
+  bottom: 0;
+  width: 120px;
+  transform-origin: 50% 100%;
+  animation: sway 2.4s ease-in-out infinite;
+}
+
+.bee {
+  position: absolute;
+  left: 100px;
+  top: 40px;
+  width: 64px;
+  animation: blownAway 3.6s ease-in infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes blownAway {
+  0% {
+    opacity: 0;
+    transform: translate(-30px, 20px) rotate(-25deg) scale(0.8);
+  }
+  15% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(30px, -10px) rotate(5deg) scale(0.95);
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(90px, -40px) rotate(30deg) scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tornado,
+  .bee {
+    animation: none;
+  }
+
+  .bee {
+    transform: translate(30px, -10px) rotate(5deg);
+  }
 }
 
 .home {

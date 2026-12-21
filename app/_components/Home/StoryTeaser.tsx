@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { assetPath } from "@/app/utils/assetPath";
 import styles from "./StoryTeaser.module.scss";
 
 const StoryTeaser = ({ photo }: { photo: string }) => {
@@ -7,7 +8,12 @@ const StoryTeaser = ({ photo }: { photo: string }) => {
       <div
         className={styles.teaser__photo}
         style={photo ? { backgroundImage: `url(${photo})` } : undefined}
-      />
+      >
+        {!photo && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={assetPath("/images/bee.svg")} alt="" className={styles.teaser__bee} />
+        )}
+      </div>
       <div>
         <h2>Kaip viskas prasidėjo</h2>
         <p>Dovana, kuri užpildė kiekvieną laisvą minutę…</p>
