@@ -22,9 +22,9 @@ export default async function Home() {
     <main>
       <Hero />
       <p className={styles.intro}>{INTRO}</p>
+      <StoryTeaser photo={about.photo} />
       <LatestPosts posts={posts} />
       <StatsStrip stats={stats} />
-      <StoryTeaser photo={about.photo} />
     </main>
   );
 }
