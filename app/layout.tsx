@@ -1,4 +1,4 @@
-import { Kalam, Nunito, Young_Serif } from "next/font/google";
+import { Kalam, Nunito, Patrick_Hand_SC, Young_Serif } from "next/font/google";
 import "./globals.scss";
 import Navigation from "@/app/_components/Navigation/Navigation";
 import Footer from "@/app/_components/Footer/Footer";
@@ -19,6 +19,7 @@ export const metadata = {
 };
 
 const kalam = Kalam({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-hand" });
+const patrickHand = Patrick_Hand_SC({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-name" });
 
 export default function RootLayout({
   children,
@@ -26,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="lt" className={`${youngSerif.variable} ${kalam.variable}`}>
+    <html lang="lt" className={`${youngSerif.variable} ${kalam.variable} ${patrickHand.variable}`}>
       <body className={nunito.className}>
         <Navigation />
         {children}
