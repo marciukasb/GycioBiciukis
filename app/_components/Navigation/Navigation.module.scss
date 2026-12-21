@@ -16,7 +16,8 @@
 
   @include breakpoint-md {
     height: $defaultNavHeight;
-    padding: 0 32px;
+    // The bar is full width, but its content lines up with <main>
+    padding: 0 max(32px, calc((100% - #{$sectionWidth}) / 2 + 32px));
   }
 
   &__name {
