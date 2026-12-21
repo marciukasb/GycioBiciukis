@@ -2,9 +2,14 @@
   margin-bottom: 40px;
   font-size: 18px;
 
+  // From 600px the headline is on the photo, so the intro follows the logo hanging below it.
+  // Padding, not margin: a margin would merge with the hero's and add nothing.
+  @media (min-width: 600px) {
+    padding-top: 28px;
+  }
+
   @include breakpoint-md {
-    // Clear of the logo that hangs below the hero
-    margin-top: 24px;
+    padding-top: 40px;
     margin-bottom: 48px;
     font-size: 20px;
   }
