@@ -5,6 +5,7 @@ Lithuanian-only website for a beekeeper (Gytis): what he builds, what he learns,
 ## Commands
 
 ```bash
+nvm use              # Node 24 from .nvmrc, same as CI
 npm install
 npm run dev          # http://localhost:3000
 npm test -- --run    # vitest, one pass (plain `npm test` watches)
