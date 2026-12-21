@@ -1,5 +1,5 @@
-// A preview of the newest post: small photo, a few lines of summary
-.featured {
+// A post as one full-width row: small photo, a few lines of summary
+.wide {
   display: grid;
   grid-template-columns: 96px 1fr;
   align-items: start;
@@ -57,7 +57,7 @@
   }
 }
 
-.featuredNoImage {
+.wideNoImage {
   grid-template-columns: 1fr;
   border-left: 6px solid $honey;
 }
