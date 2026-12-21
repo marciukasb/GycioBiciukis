@@ -13,16 +13,18 @@ export default async function About() {
   const { html, photo } = await readAbout();
   return (
     <main>
-      <h1>Kaip viskas prasidėjo</h1>
-      {photo && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={photo} alt="" className={styles.photo} />
-      )}
-      {html ? (
-        <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
-      ) : (
-        <p className="note">Istorija jau rašoma…</p>
-      )}
+      <article className={styles.article}>
+        <h1>Kaip viskas prasidėjo</h1>
+        {photo && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={photo} alt="" className={styles.photo} />
+        )}
+        {html ? (
+          <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
+        ) : (
+          <p className="note">Istorija jau rašoma…</p>
+        )}
+      </article>
     </main>
   );
 }
