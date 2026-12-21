@@ -19,7 +19,7 @@ export const metadata = {
 };
 
 const kalam = Kalam({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-hand" });
-const patrickHand = Patrick_Hand_SC({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-name" });
+const patrickHand = Patrick_Hand_SC({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-lettering" });
 
 export default function RootLayout({
   children,
