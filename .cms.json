@@ -1,6 +1,6 @@
 {
   "language": "lt",
-  "deployWorkflow": "pages.yml",
+  "deployWorkflow": "main.yml",
   "collections": [
     {
       "name": "Įrašai",

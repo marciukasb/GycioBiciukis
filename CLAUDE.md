@@ -39,11 +39,11 @@ npm run lint
 
 ## ⚠️ Deploys
 
-Every push to `master` runs two workflows:
+The site is live since 2026-12-21, so every push to `master` publishes it:
 - `main.yml` tests, builds and rsyncs `out/` to the **live domain gyciobiciukis.lt**.
-- `pages.yml` builds a preview with the base path and publishes it to GitHub Pages.
+- `pages.yml` (the old GitHub Pages preview) is disabled in GitHub Actions since the launch.
 
-So work on a branch and open a pull request; don't push to `master` unless you mean to publish. Add `[skip ci]` to a commit message to skip both deploys for docs-only changes.
+So work on a branch and open a pull request; don't push to `master` unless you mean to publish. Add `[skip ci]` to a commit message to skip the deploy for docs-only changes.
 
 ## Workflow
 
@@ -52,7 +52,7 @@ Built with the Superpowers plugin: brainstorm → spec and plan in `docs/superpo
 ## Open items
 
 - `HERO_IMAGE` in `app/_data/site.ts` is empty, so the hero falls back to a gradient until a real photo is added.
-- **Newsletter sign-up is NOT implemented. This must be resolved before launch.** Only the shell exists: `app/_components/Newsletter/Newsletter.tsx` renders nothing because `NEWSLETTER` in `app/_data/newsletter.ts` is `null`. It is used in the footer (`app/layout.tsx`) and at the end of each post (`app/irasai/[slug]/page.tsx`). Still to do (see "Newsletter" in the design spec):
+- **Newsletter sign-up is NOT implemented.** The site launched without it. Only the shell exists: `app/_components/Newsletter/Newsletter.tsx` renders nothing because `NEWSLETTER` in `app/_data/newsletter.ts` is `null`. It is used in the footer (`app/layout.tsx`) and at the end of each post (`app/irasai/[slug]/page.tsx`). Still to do (see "Newsletter" in the design spec):
   1. Choose a service (candidates: MailerLite, Buttondown, Kit). It must include **RSS-to-email on a free plan** at under 100 subscribers, plus double opt-in and unsubscribe (GDPR).
   2. Fill in `NEWSLETTER` (`action`, `emailField`, any `hidden` fields) from that service's form markup, and point its RSS-to-email at `https://gyciobiciukis.lt/rss.xml`.
   3. Add the success and error messages in Lithuanian that the spec asks for. Today the form just posts to the service in a new tab (`target="_blank"`) and shows no feedback on the site.
