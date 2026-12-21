@@ -12,6 +12,8 @@
 
   &__photo {
     flex: none;
+    display: grid;
+    place-items: center;
     width: 96px;
     height: 96px;
     border-radius: 50%;
@@ -24,6 +26,11 @@
       width: 140px;
       height: 140px;
     }
+  }
+
+  &__bee {
+    width: 86%;
+    transform: rotate(-10deg);
   }
 
   &__link {

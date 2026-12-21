@@ -1,6 +1,6 @@
 import Link from "next/link";
 import pageData from "./_data/meta";
-import Logo from "./_components/Logo/Logo";
+import { assetPath } from "./utils/assetPath";
 import styles from "./not-found.module.scss";
 
 const page = pageData["404"];
@@ -13,9 +13,14 @@ export const metadata = {
 export default function NotFound() {
   return (
     <main className={styles.notFound}>
-      <Logo size={120} className={styles.logo} />
+      <div className={styles.scene} aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={assetPath("/images/tornado.svg")} alt="" className={styles.tornado} />
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={assetPath("/images/bee.svg")} alt="" className={styles.bee} />
+      </div>
       <h1>Puslapis nerastas</h1>
-      <p className="note">Atrodo, ši bitė nuskrido kitur.</p>
+      <p className="note">Panašu, kad ši bitė pasiklydo ieškodama skaniausių žiedadulkių.</p>
       <Link href="/" className={styles.home}>
         Grįžti į pradžią
       </Link>

@@ -9,8 +9,77 @@
   }
 }
 
-.logo {
-  transform: rotate(-8deg);
+.scene {
+  position: relative;
+  width: 240px;
+  height: 160px;
+}
+
+.tornado {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 120px;
+  transform: rotate(14deg);
+  transform-origin: 50% 100%;
+  animation: sway 2.4s ease-in-out infinite;
+}
+
+// Starts at the tornado's top-right tip, so the flight never crosses its lines
+.bee {
+  position: absolute;
+  left: 91px;
+  top: 20px;
+  width: 64px;
+  animation: buzzAway 3.4s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(18deg);
+  }
+}
+
+@keyframes buzzAway {
+  0% {
+    opacity: 0;
+    transform: translate(-6px, 8px) rotate(-10deg) scale(0.85);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(-15deg) scale(0.9);
+  }
+  32% {
+    transform: translate(28px, -16px) rotate(-25deg) scale(0.95);
+  }
+  52% {
+    transform: translate(56px, -10px) rotate(-5deg) scale(0.95);
+  }
+  72% {
+    transform: translate(86px, -30px) rotate(-22deg) scale(1);
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(118px, -38px) rotate(-12deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tornado,
+  .bee {
+    animation: none;
+  }
+
+  .bee {
+    transform: translate(28px, -16px) rotate(-25deg);
+  }
 }
 
 .home {
