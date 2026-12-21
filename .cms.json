@@ -12,13 +12,15 @@
           "name": "title",
           "type": "text",
           "label": "Pavadinimas",
-          "hint": "Rodomas įrašo viršuje ir įrašų sąraše."
+          "hint": "Rodomas įrašo viršuje ir įrašų sąraše.",
+          "maxLength": 60
         },
         {
           "name": "summary",
           "type": "textarea",
           "label": "Santrauka",
-          "hint": "1–2 sakiniai apie įrašą. Rodomi pagrindiniame puslapyje prie naujausio įrašo ir kai kas nors pasidalina nuoroda į įrašą."
+          "hint": "1–2 sakiniai apie įrašą. Rodomi pagrindiniame puslapyje prie naujausio įrašo ir kai kas nors pasidalina nuoroda į įrašą.",
+          "maxLength": 160
         },
         {
           "name": "topic",
