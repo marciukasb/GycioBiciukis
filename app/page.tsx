@@ -1,12 +1,10 @@
 import pageData from "./_data/meta";
-import { INTRO } from "./_data/site";
 import Hero from "./_components/Home/Hero";
 import LatestPosts from "./_components/Home/LatestPosts";
 import StatsStrip from "./_components/Home/StatsStrip";
 import StoryTeaser from "./_components/Home/StoryTeaser";
 import { readAllPosts } from "./utils/blog";
 import { readAbout, readStats } from "./utils/content";
-import styles from "./page.module.scss";
 
 const page = pageData["Home"];
 
@@ -21,7 +19,6 @@ export default async function Home() {
   return (
     <main>
       <Hero />
-      <p className={styles.intro}>{INTRO}</p>
       <StoryTeaser photo={about.photo} />
       <LatestPosts posts={posts} />
       <StatsStrip stats={stats} />

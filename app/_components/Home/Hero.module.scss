@@ -3,7 +3,7 @@ $overlay-min: 600px;
 
 .hero {
   position: relative;
-  margin-bottom: 8px;
+  margin-bottom: 40px;
 
   @media (min-width: $overlay-min) {
     margin-bottom: 64px;
@@ -57,13 +57,11 @@ $overlay-min: 600px;
     }
   }
 
-  &__title {
+  // The headline and the intro under it
+  &__text {
     // Below the photo, clear of the logo hanging off its bottom edge
-    margin: 72px 0 0;
+    margin-top: 72px;
     color: $ink;
-    font-family: var(--font-lettering), cursive;
-    font-size: 30px;
-    line-height: 1.1;
 
     @media (min-width: $overlay-min) {
       position: absolute;
@@ -82,8 +80,34 @@ $overlay-min: 600px;
       right: 36px;
       bottom: 36px;
       left: auto;
-      max-width: 520px;
+      max-width: 560px;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    color: inherit;
+    font-family: var(--font-lettering), cursive;
+    font-size: 30px;
+    line-height: 1.1;
+
+    @include breakpoint-md {
       font-size: 52px;
+    }
+  }
+
+  &__intro {
+    margin: 8px 0 0;
+    font-size: 18px;
+    line-height: 1.5;
+
+    @media (min-width: $overlay-min) {
+      font-size: 17px;
+    }
+
+    @include breakpoint-md {
+      margin-top: 12px;
+      font-size: 19px;
     }
   }
 
