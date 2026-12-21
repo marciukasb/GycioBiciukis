@@ -1,51 +1,87 @@
+// Phones show the headline under the photo; from $overlay-min it sits on the photo
+$overlay-min: 600px;
+
 .hero {
   position: relative;
-  margin-bottom: 64px;
+  margin-bottom: 8px;
+
+  @media (min-width: $overlay-min) {
+    margin-bottom: 64px;
+  }
 
   @include breakpoint-md {
     margin-bottom: 80px;
   }
 
+  &__frame {
+    position: relative;
+  }
+
   &__photo {
     position: relative;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
     min-height: 300px;
-    padding: 20px;
-    // On phones the headline sits above the sticker so the logo never covers it
-    padding-bottom: 112px;
     border-radius: 20px;
     overflow: hidden;
     background: linear-gradient(160deg, #d8b071, #8a6236 70%, #5e4024);
-    background-size: cover;
-    background-position: center;
 
     @include breakpoint-md {
       min-height: 460px;
-      padding: 36px;
     }
 
-    // Keeps the headline readable over any photo
-    &::after {
+    // The photo gets its own layer so the old-photo tint doesn't touch the headline
+    &::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(#20140a, 0.6), transparent 60%);
+      background: var(--hero-image) 60% 30% / cover no-repeat;
+      filter: sepia(0.45) saturate(0.85) brightness(0.92);
+
+      // Wider frames zoom in from the left edge, so the hives move right, out from under the logo
+      @media (min-width: 600px) {
+        background-position: 0% 30%;
+        transform: scale(1.15);
+        transform-origin: 0% 30%;
+      }
+    }
+
+    // Keeps the headline readable over any photo
+    @media (min-width: $overlay-min) {
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(to top, rgba(#20140a, 0.6), transparent 60%),
+          linear-gradient(to left, rgba(#20140a, 0.55), transparent 65%);
+      }
     }
   }
 
   &__title {
-    position: relative;
-    z-index: 1;
-    max-width: 60%;
-    margin: 0;
-    color: $card;
-    text-align: right;
+    // Below the photo, clear of the logo hanging off its bottom edge
+    margin: 72px 0 0;
+    color: $ink;
     font-family: var(--font-lettering), cursive;
     font-size: 30px;
+    line-height: 1.1;
+
+    @media (min-width: $overlay-min) {
+      position: absolute;
+      z-index: 1;
+      right: 20px;
+      bottom: 20px;
+      // Below md the logo covers the bottom-left corner
+      left: 170px;
+      margin: 0;
+      color: $card;
+      text-align: right;
+      text-shadow: 0 1px 3px rgba(#20140a, 0.7), 0 0 18px rgba(#20140a, 0.55);
+    }
 
     @include breakpoint-md {
+      right: 36px;
+      bottom: 36px;
+      left: auto;
       max-width: 520px;
       font-size: 52px;
     }

@@ -6,13 +6,14 @@ import styles from "./Hero.module.scss";
 const Hero = () => {
   return (
     <section className={styles.hero}>
-      <div
-        className={styles.hero__photo}
-        style={HERO_IMAGE ? { backgroundImage: `url(${assetPath(HERO_IMAGE)})` } : undefined}
-      >
-        <h1 className={styles.hero__title}>{TAGLINE}</h1>
+      <div className={styles.hero__frame}>
+        <div
+          className={styles.hero__photo}
+          style={HERO_IMAGE ? ({ "--hero-image": `url(${assetPath(HERO_IMAGE)})` } as React.CSSProperties) : undefined}
+        />
+        <Logo size={230} className={styles.hero__logo} />
       </div>
-      <Logo size={230} className={styles.hero__logo} />
+      <h1 className={styles.hero__title}>{TAGLINE}</h1>
     </section>
   );
 };

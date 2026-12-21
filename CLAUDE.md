@@ -51,7 +51,6 @@ Built with the Superpowers plugin: brainstorm → spec and plan in `docs/superpo
 
 ## Open items
 
-- `HERO_IMAGE` in `app/_data/site.ts` is empty, so the hero falls back to a gradient until a real photo is added.
 - **Newsletter sign-up is NOT implemented.** The site launched without it. Only the shell exists: `app/_components/Newsletter/Newsletter.tsx` renders nothing because `NEWSLETTER` in `app/_data/newsletter.ts` is `null`. It is used in the footer (`app/layout.tsx`) and at the end of each post (`app/irasai/[slug]/page.tsx`). Still to do (see "Newsletter" in the design spec):
   1. Choose a service (candidates: MailerLite, Buttondown, Kit). It must include **RSS-to-email on a free plan** at under 100 subscribers, plus double opt-in and unsubscribe (GDPR).
   2. Fill in `NEWSLETTER` (`action`, `emailField`, any `hidden` fields) from that service's form markup, and point its RSS-to-email at `https://gyciobiciukis.lt/rss.xml`.
