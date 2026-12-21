@@ -15,7 +15,7 @@ export default function NotFound() {
     <main className={styles.notFound}>
       <Logo size={120} className={styles.logo} />
       <h1>Puslapis nerastas</h1>
-      <p className="hand">Atrodo, ši bitė nuskrido kitur.</p>
+      <p className="note">Atrodo, ši bitė nuskrido kitur.</p>
       <Link href="/" className={styles.home}>
         Grįžti į pradžią
       </Link>

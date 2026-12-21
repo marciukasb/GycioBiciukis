@@ -41,9 +41,8 @@ h1,
 h2,
 h3,
 h4,
-.serif {
-  font-family: var(--font-serif), Georgia, serif;
-  font-weight: 400;
+.heading {
+  font-weight: 600;
   line-height: 1.15;
   color: $ink;
 }
@@ -62,8 +61,7 @@ h2 {
   font-size: 24px;
 }
 
-.hand {
-  font-family: var(--font-hand), cursive;
+.note {
   color: $amber;
   font-size: 1.15em;
   line-height: 1.3;

@@ -14,7 +14,7 @@ const PostNav = ({ newer, older }: PostNavProps) => {
       {newer ? (
         <Link href={`/irasai/${newer.slug}`} className={styles.link}>
           <span>← Naujesnis</span>
-          <b className="serif">{newer.title}</b>
+          <b className="heading">{newer.title}</b>
         </Link>
       ) : (
         <span />
@@ -22,7 +22,7 @@ const PostNav = ({ newer, older }: PostNavProps) => {
       {older && (
         <Link href={`/irasai/${older.slug}`} className={`${styles.link} ${styles.older}`}>
           <span>Senesnis →</span>
-          <b className="serif">{older.title}</b>
+          <b className="heading">{older.title}</b>
         </Link>
       )}
     </nav>

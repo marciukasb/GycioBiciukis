@@ -21,7 +21,7 @@ export default async function About() {
       {html ? (
         <div className="prose" dangerouslySetInnerHTML={{ __html: html }} />
       ) : (
-        <p className="hand">Istorija jau rašoma…</p>
+        <p className="note">Istorija jau rašoma…</p>
       )}
     </main>
   );

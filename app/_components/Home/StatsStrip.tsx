@@ -15,7 +15,7 @@ const StatsStrip = ({ stats }: { stats: Stats }) => {
     <section className={styles.strip}>
       {tiles.map(({ key, label }) => (
         <div key={key} className={styles.tile}>
-          <b className="serif">{stats[key]}</b>
+          <b className="heading">{stats[key]}</b>
           <span>{label}</span>
         </div>
       ))}
