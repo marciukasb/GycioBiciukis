@@ -20,6 +20,8 @@
     display: block;
     aspect-ratio: 4 / 3;
     background: $line;
+    border-radius: 8px;
+    overflow: hidden;
 
     img {
       object-fit: cover;
