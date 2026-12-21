@@ -2,8 +2,8 @@ import Link from "next/link";
 import type { BlogPost } from "@/app/types/BlogPost";
 import { homePostLayout } from "@/app/utils/posts";
 import EmptyPosts from "../Posts/EmptyPosts";
-import FeaturedPost from "../Posts/FeaturedPost";
-import PostCard from "../Posts/PostCard";
+import PostGrid from "../Posts/PostGrid";
+import WidePostCard from "../Posts/WidePostCard";
 import styles from "./LatestPosts.module.scss";
 
 const LatestPosts = ({ posts }: { posts: BlogPost[] }) => {
@@ -20,13 +20,11 @@ const LatestPosts = ({ posts }: { posts: BlogPost[] }) => {
   return (
     <section className={styles.section}>
       <h2>Naujausias įrašas</h2>
-      <FeaturedPost post={featured} />
+      <WidePostCard post={featured} />
       {rest.length > 0 && (
         <>
-          <div className={styles.grid}>
-            {rest.map(post => (
-              <PostCard key={post.slug} post={post} />
-            ))}
+          <div className={styles.rest}>
+            <PostGrid posts={rest} />
           </div>
           <Link href="/irasai" className={styles.all}>
             Visi įrašai →

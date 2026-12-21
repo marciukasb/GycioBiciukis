@@ -2,14 +2,8 @@
   margin-bottom: 48px;
 }
 
-.grid {
-  display: grid;
-  gap: 20px;
+.rest {
   margin-top: 24px;
-
-  @include breakpoint-md {
-    grid-template-columns: repeat(3, 1fr);
-  }
 }
 
 .all {

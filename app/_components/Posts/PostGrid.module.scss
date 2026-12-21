@@ -7,3 +7,12 @@
     gap: 24px;
   }
 }
+
+.rows {
+  display: grid;
+  gap: 20px;
+
+  @include breakpoint-md {
+    gap: 24px;
+  }
+}
