@@ -1,4 +1,5 @@
 {
+  "language": "lt",
   "deployWorkflow": "pages.yml",
   "collections": [
     {
@@ -9,11 +10,15 @@
       "fields": [
         {
           "name": "title",
-          "type": "text"
+          "type": "text",
+          "label": "Pavadinimas",
+          "hint": "Rodomas įrašo viršuje ir įrašų sąraše."
         },
         {
           "name": "summary",
-          "type": "textarea"
+          "type": "textarea",
+          "label": "Santrauka",
+          "hint": "1–2 sakiniai apie įrašą. Rodomi pagrindiniame puslapyje prie naujausio įrašo ir kai kas nors pasidalina nuoroda į įrašą."
         },
         {
           "name": "topic",
@@ -23,19 +28,28 @@
             "Žinios",
             "Bitynas",
             "Spiečiai"
-          ]
+          ],
+          "label": "Tema",
+          "hint": "Lankytojai gali peržiūrėti tik pasirinktos temos įrašus."
         },
         {
           "name": "date",
-          "type": "date"
+          "type": "date",
+          "label": "Data",
+          "hint": "Įrašai rikiuojami pagal datą, naujausi viršuje."
         },
         {
           "name": "photos",
-          "type": "gallery"
+          "type": "gallery",
+          "label": "Nuotraukos",
+          "hint": "Pirmoji nuotrauka bus viršelis: ji rodoma įrašo viršuje ir įrašų sąraše. Kitos rodomos po tekstu, nebent jas įterpėte į patį tekstą."
         },
         {
           "name": "body",
-          "type": "markdown"
+          "type": "markdown",
+          "label": "Tekstas",
+          "hint": "Pats įrašas. Kairėje rašote, dešinėje matote, kaip atrodys. Paveikslėlio mygtuku nuotrauką įterpsite tiesiai į tekstą.",
+          "toolbar": "simple"
         }
       ]
     }
@@ -47,16 +61,18 @@
       "fields": [
         {
           "name": "aviliai",
-          "type": "number"
+          "type": "number",
+          "label": "Aviliai"
         },
         {
           "name": "sodai",
-          "type": "number"
+          "type": "number",
+          "label": "Sodai"
         },
         {
           "name": "seimos",
           "type": "number",
-          "label": "bičių šeimos"
+          "label": "Bičių šeimos"
         }
       ]
     }

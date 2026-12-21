@@ -20,7 +20,7 @@ export default function NotFound() {
         <img src={assetPath("/images/bee.svg")} alt="" className={styles.bee} />
       </div>
       <h1>Puslapis nerastas</h1>
-      <p className="hand">Panašu, kad ši bitė pasiklydo ieškodama skaniausių žiedadulkių.</p>
+      <p className="note">Panašu, kad ši bitė pasiklydo ieškodama skaniausių žiedadulkių.</p>
       <Link href="/" className={styles.home}>
         Grįžti į pradžią
       </Link>
