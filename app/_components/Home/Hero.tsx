@@ -8,7 +8,7 @@ const Hero = () => {
     <section className={styles.hero}>
       <div
         className={styles.hero__photo}
-        style={HERO_IMAGE ? { backgroundImage: `url(${assetPath(HERO_IMAGE)})` } : undefined}
+        style={HERO_IMAGE ? ({ "--hero-image": `url(${assetPath(HERO_IMAGE)})` } as React.CSSProperties) : undefined}
       >
         <h1 className={styles.hero__title}>{TAGLINE}</h1>
       </div>

@@ -18,12 +18,19 @@
     border-radius: 20px;
     overflow: hidden;
     background: linear-gradient(160deg, #d8b071, #8a6236 70%, #5e4024);
-    background-size: cover;
-    background-position: center;
 
     @include breakpoint-md {
       min-height: 460px;
       padding: 36px;
+    }
+
+    // The photo gets its own layer so the old-photo tint doesn't touch the headline
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--hero-image) center / cover no-repeat;
+      filter: sepia(0.45) saturate(0.85) brightness(0.92);
     }
 
     // Keeps the headline readable over any photo
@@ -42,6 +49,8 @@
     margin: 0;
     color: $card;
     text-align: right;
+    // On phones the headline sits over the lighter top of the photo, past the bottom gradient
+    text-shadow: 0 1px 3px rgba(#20140a, 0.7), 0 0 18px rgba(#20140a, 0.55);
     font-family: var(--font-lettering), cursive;
     font-size: 30px;
 
