@@ -10,7 +10,7 @@ const links = [
 const Navigation = () => {
   return (
     <nav className={styles.navigation}>
-      <Link href="/" className={`${styles.navigation__name} serif`}>
+      <Link href="/" className={styles.navigation__name}>
         {SITE_NAME}
       </Link>
       <div className={styles.navigation__menu}>
