@@ -23,6 +23,13 @@
           "maxLength": 160
         },
         {
+          "name": "body",
+          "type": "markdown",
+          "label": "Tekstas",
+          "hint": "Pats įrašas. Kairėje rašote, dešinėje matote, kaip atrodys. Paveikslėlio mygtuku nuotrauką įterpsite tiesiai į tekstą.",
+          "toolbar": "simple"
+        },
+        {
           "name": "topic",
           "type": "select",
           "options": [
@@ -45,13 +52,6 @@
           "type": "gallery",
           "label": "Nuotraukos",
           "hint": "Pirmoji nuotrauka bus viršelis: ji rodoma įrašo viršuje ir įrašų sąraše. Kitos rodomos po tekstu, nebent jas įterpėte į patį tekstą."
-        },
-        {
-          "name": "body",
-          "type": "markdown",
-          "label": "Tekstas",
-          "hint": "Pats įrašas. Kairėje rašote, dešinėje matote, kaip atrodys. Paveikslėlio mygtuku nuotrauką įterpsite tiesiai į tekstą.",
-          "toolbar": "simple"
         }
       ]
     }
