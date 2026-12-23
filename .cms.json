@@ -4,6 +4,10 @@
   "collections": [
     {
       "name": "Įrašai",
+      "label": {
+        "lt": "Įrašai",
+        "en": "Posts"
+      },
       "folder": "app/_data/_blog",
       "imageFolder": "public/images",
       "imageUrlPrefix": "/images",
@@ -11,22 +15,40 @@
         {
           "name": "title",
           "type": "text",
-          "label": "Pavadinimas",
-          "hint": "Rodomas įrašo viršuje ir įrašų sąraše.",
+          "label": {
+            "lt": "Pavadinimas",
+            "en": "Title"
+          },
+          "hint": {
+            "lt": "Rodomas įrašo viršuje ir įrašų sąraše.",
+            "en": "Shown at the top of the post and in the list of posts."
+          },
           "maxLength": 60
         },
         {
           "name": "summary",
           "type": "textarea",
-          "label": "Santrauka",
-          "hint": "1–2 sakiniai apie įrašą. Rodomi pagrindiniame puslapyje prie naujausio įrašo ir kai kas nors pasidalina nuoroda į įrašą.",
+          "label": {
+            "lt": "Santrauka",
+            "en": "Summary"
+          },
+          "hint": {
+            "lt": "1–2 sakiniai apie įrašą. Rodomi pagrindiniame puslapyje prie naujausio įrašo ir kai kas nors pasidalina nuoroda į įrašą.",
+            "en": "1–2 sentences about the post. Shown on the home page next to the newest post, and when someone shares a link to the post."
+          },
           "maxLength": 160
         },
         {
           "name": "body",
           "type": "markdown",
-          "label": "Tekstas",
-          "hint": "Pats įrašas. Kairėje rašote, dešinėje matote, kaip atrodys. Paveikslėlio mygtuku nuotrauką įterpsite tiesiai į tekstą.",
+          "label": {
+            "lt": "Tekstas",
+            "en": "Text"
+          },
+          "hint": {
+            "lt": "Pats įrašas. Kairėje rašote, dešinėje matote, kaip atrodys. Paveikslėlio mygtuku nuotrauką įterpsite tiesiai į tekstą.",
+            "en": "The post itself. Write on the left and see how it will look on the right. The picture button puts a photo right into the text."
+          },
           "toolbar": "simple"
         },
         {
@@ -38,20 +60,38 @@
             "Bitynas",
             "Spiečiai"
           ],
-          "label": "Tema",
-          "hint": "Lankytojai gali peržiūrėti tik pasirinktos temos įrašus."
+          "label": {
+            "lt": "Tema",
+            "en": "Topic"
+          },
+          "hint": {
+            "lt": "Lankytojai gali peržiūrėti tik pasirinktos temos įrašus.",
+            "en": "Visitors can show only the posts on one topic."
+          }
         },
         {
           "name": "date",
           "type": "date",
-          "label": "Data",
-          "hint": "Įrašai rikiuojami pagal datą, naujausi viršuje."
+          "label": {
+            "lt": "Data",
+            "en": "Date"
+          },
+          "hint": {
+            "lt": "Įrašai rikiuojami pagal datą, naujausi viršuje.",
+            "en": "Posts are sorted by date, newest first."
+          }
         },
         {
           "name": "photos",
           "type": "gallery",
-          "label": "Nuotraukos",
-          "hint": "Pirmoji nuotrauka bus viršelis: ji rodoma įrašo viršuje ir įrašų sąraše. Kitos rodomos po tekstu, nebent jas įterpėte į patį tekstą."
+          "label": {
+            "lt": "Nuotraukos",
+            "en": "Photos"
+          },
+          "hint": {
+            "lt": "Pirmoji nuotrauka bus viršelis: ji rodoma įrašo viršuje ir įrašų sąraše. Kitos rodomos po tekstu, nebent jas įterpėte į patį tekstą.",
+            "en": "The first photo is the cover: it is shown at the top of the post and in the list of posts. The others are shown below the text, unless you put them into the text itself."
+          }
         }
       ]
     }
@@ -59,22 +99,35 @@
   "singles": [
     {
       "name": "Bitynas skaičiais",
+      "label": {
+        "lt": "Bitynas skaičiais",
+        "en": "Apiary in numbers"
+      },
       "file": "app/_data/stats.md",
       "fields": [
         {
           "name": "aviliai",
           "type": "number",
-          "label": "Aviliai"
+          "label": {
+            "lt": "Aviliai",
+            "en": "Hives"
+          }
         },
         {
           "name": "sodai",
           "type": "number",
-          "label": "Sodai"
+          "label": {
+            "lt": "Sodai",
+            "en": "Gardens"
+          }
         },
         {
           "name": "seimos",
           "type": "number",
-          "label": "Bičių šeimos"
+          "label": {
+            "lt": "Bičių šeimos",
+            "en": "Bee colonies"
+          }
         }
       ]
     }
