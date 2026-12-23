@@ -3,7 +3,6 @@ date: "2026-12-23"
 photos:
   - /images/irasas-2026-12-23-3-0zt7.jpg
   - /images/irasas-2026-12-23-4-66yj.jpg
-  - /images/irasas-2026-12-23-5-fk4k.jpg
   - /images/irasas-2026-12-23-6-yd01.jpg
 title: Su Kalėdom, tėti
 summary: Kodėl atsirado ši svetainė - ir kodėl mes labai laukiam tavo įrašų
