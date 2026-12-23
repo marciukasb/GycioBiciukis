@@ -2,7 +2,7 @@ import Link from "next/link";
 import { assetPath } from "@/app/utils/assetPath";
 import styles from "./StoryTeaser.module.scss";
 
-const StoryTeaser = ({ photo }: { photo: string }) => {
+const StoryTeaser = ({ title, photo }: { title: string; photo: string }) => {
   return (
     <section className={styles.teaser}>
       <div
@@ -15,7 +15,7 @@ const StoryTeaser = ({ photo }: { photo: string }) => {
         )}
       </div>
       <div>
-        <h2>Kaip viskas prasidėjo</h2>
+        <h2>{title}</h2>
         <p>Dovana, kuri užpildė kiekvieną laisvą minutę…</p>
         <Link href="/apie" className={styles.teaser__link}>
           Skaityti →

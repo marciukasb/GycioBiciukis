@@ -130,6 +130,56 @@
           }
         }
       ]
+    },
+    {
+      "name": "Apie",
+      "label": {
+        "lt": "Apie",
+        "en": "About"
+      },
+      "file": "app/_data/about.md",
+      "imageFolder": "public/images",
+      "imageUrlPrefix": "/images",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "label": {
+            "lt": "Pavadinimas",
+            "en": "Title"
+          },
+          "hint": {
+            "lt": "Puslapio „Apie“ antraštė. Ji rodoma ir pagrindiniame puslapyje.",
+            "en": "The heading of the About page. Also shown on the home page."
+          },
+          "maxLength": 60
+        },
+        {
+          "name": "photo",
+          "type": "image",
+          "label": {
+            "lt": "Nuotrauka",
+            "en": "Photo"
+          },
+          "hint": {
+            "lt": "Rodoma viršuje, kaip šiek tiek pakreipta nuotrauka su baltu rėmeliu. Visa, neapkarpyta.",
+            "en": "Shown at the top as a slightly tilted photo with a white frame. Whole, not cropped."
+          }
+        },
+        {
+          "name": "body",
+          "type": "markdown",
+          "label": {
+            "lt": "Tekstas",
+            "en": "Text"
+          },
+          "hint": {
+            "lt": "Istorija apie bityną. Kairėje rašote, dešinėje matote, kaip atrodys.",
+            "en": "The story of the apiary. Write on the left and see how it will look on the right."
+          },
+          "toolbar": "simple"
+        }
+      ]
     }
   ]
 }

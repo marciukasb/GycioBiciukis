@@ -41,8 +41,15 @@ describe('readAbout', () => {
     expect(about.photo).toBe('/images/tetis.jpg');
   });
 
+  it('returns the title, or the default one when it is empty', async () => {
+    vi.mocked(readFile).mockResolvedValue('---\ntitle: "Kaip atsirado bitės"\n---\n\nSveiki' as any);
+    expect((await readAbout()).title).toBe('Kaip atsirado bitės');
+    vi.mocked(readFile).mockResolvedValue('---\ntitle: ""\n---\n\nSveiki' as any);
+    expect((await readAbout()).title).toBe('Kaip viskas prasidėjo');
+  });
+
   it('returns empty content when the file is missing', async () => {
     vi.mocked(readFile).mockRejectedValue(new Error('ENOENT'));
-    expect(await readAbout()).toEqual({ html: '', photo: '' });
+    expect(await readAbout()).toEqual({ title: 'Kaip viskas prasidėjo', html: '', photo: '' });
   });
 });

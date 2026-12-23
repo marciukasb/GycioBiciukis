@@ -10,11 +10,11 @@ export const metadata = {
 };
 
 export default async function About() {
-  const { html, photo } = await readAbout();
+  const { title, html, photo } = await readAbout();
   return (
     <main>
       <article className={styles.article}>
-        <h1>Kaip viskas prasidėjo</h1>
+        <h1>{title}</h1>
         {photo && (
           // eslint-disable-next-line @next/next/no-img-element
           <img src={photo} alt="" className={styles.photo} />

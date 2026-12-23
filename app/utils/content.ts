@@ -8,7 +8,9 @@ const DATA_DIR = join(process.cwd(), 'app/_data');
 
 export type Stats = { aviliai: number | null; sodai: number | null; seimos: number | null };
 
-export type About = { html: string; photo: string };
+export const DEFAULT_ABOUT_TITLE = 'Kaip viskas prasidėjo';
+
+export type About = { title: string; html: string; photo: string };
 
 function toNumber(value: unknown): number | null {
   if (typeof value !== 'number' && typeof value !== 'string') return null;
@@ -29,8 +31,9 @@ export async function readStats(): Promise<Stats> {
 export async function readAbout(): Promise<About> {
   try {
     const { data, content } = matter(await readFile(join(DATA_DIR, 'about.md'), 'utf-8'), {});
-    return { html: markdown.parse(content) as string, photo: assetPath((data.photo as string) ?? '') };
+    const title = typeof data.title === 'string' && data.title.trim() ? data.title.trim() : DEFAULT_ABOUT_TITLE;
+    return { title, html: markdown.parse(content) as string, photo: assetPath((data.photo as string) ?? '') };
   } catch {
-    return { html: '', photo: '' };
+    return { title: DEFAULT_ABOUT_TITLE, html: '', photo: '' };
   }
 }

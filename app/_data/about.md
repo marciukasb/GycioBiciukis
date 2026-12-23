@@ -1,7 +1,12 @@
 ---
+title: "Kaip viskas prasidėjo"
 photo: ""
 ---
 
-Kai baigėme kartu statyti namą, liko tuštuma, kurios niekas nemokėjo užpildyti. Tada dukra padovanojo bičių – ir nuo tos dienos jos užėmė kiekvieną laisvą minutę.
+Kai baigėme kartu statyti namą, liko tuštuma, kurios niekas nemokėjo užpildyti. Tada atsirado bitės – ir nuo tos dienos jos užėmė kiekvieną laisvą minutę.
 
-Žiemą dirbtuvėse gimsta nauji aviliai, sukalti pagal paties sugalvotą brėžinį ir šablonus, o pavasarį ant stogo laukia gaudyklės spiečiams. Ne kiekviena žiema būna lengva, bet aviliai vis tiek statomi, o bitės prižiūrimos.
+Avilius Gytis kala pats, pagal savo sugalvotą brėžinį ir šablonus. Žiemą dirbtuvėse gimsta nauji aviliai, pavasarį laukia gaudyklės spiečiams, o beveik kas rytą jis važiuoja aplankyti bičių. Medus, vaškas ir visa kita, ką bitės pagamina, – viskas iš ten.
+
+Čia jis dalinsis tuo, ką pastatė, ko išmoko ir kas tuo metu vyksta bityne.
+
+*Šią svetainę jam padovanojome – kad jo darbai būtų matomi ne tik dirbtuvėse.*

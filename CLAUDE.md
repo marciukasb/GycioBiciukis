@@ -25,6 +25,7 @@ npm run lint
 
 - Posts are Markdown with front matter in `app/_data/_blog/` (empty right now). Fields: `title`, `summary`, `topic`, `date`, `photos` (ordered list; the first one is the cover), with the body as Markdown.
 - Stats are in `app/_data/stats.md` (`aviliai`, `sodai`, `seimos`).
+- The About page is `app/_data/about.md` (`title`, `photo`, Markdown body), also edited in Marksman. Its title is shown on the home page too.
 - `.cms.json` describes these to [Marksman](https://github.com/marciukasb/marksman), the CMS that writes them. If you change a field name, type or folder, change `.cms.json` and the readers together.
 - Commits starting with `cms:` were made by Marksman. Don't use that prefix yourself.
 - `app/utils/photos.ts` (`galleryOutsideBody`) leaves photos that are already placed inline in the body out of the gallery. Marksman has the same rule; keep the two in step.

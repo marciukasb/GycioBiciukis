@@ -19,7 +19,7 @@ export default async function Home() {
   return (
     <main>
       <Hero />
-      <StoryTeaser photo={about.photo} />
+      <StoryTeaser title={about.title} photo={about.photo} />
       <LatestPosts posts={posts} />
       <StatsStrip stats={stats} />
     </main>
