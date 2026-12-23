@@ -40,6 +40,11 @@ main {
   @include breakpoint-md {
     padding: calc(#{$defaultNavHeight} + 32px) 32px 64px;
   }
+
+  // The padding above already spaces the footer, whichever section comes last
+  > :last-child {
+    margin-bottom: 0;
+  }
 }
 
 h1,

@@ -24,6 +24,7 @@ const LatestPosts = ({ posts }: { posts: BlogPost[] }) => {
       {rest.length > 0 && (
         <>
           <div className={styles.rest}>
+            <h2>Kiti įrašai</h2>
             <PostGrid posts={rest} />
           </div>
           <Link href="/irasai" className={styles.all}>
