@@ -3,13 +3,38 @@
   margin: 0 auto;
 }
 
+// With a photo: photo on the left, title and text on the right, across the full page width (same as the menu)
+.withPhoto {
+  max-width: none;
+
+  @include breakpoint-md {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: start;
+    gap: 56px;
+  }
+}
+
 .photo {
   display: block;
   width: 100%;
-  max-width: 520px;
-  margin: 0 0 32px;
+  // On phones keep it small enough that the story starts on the first screen
+  max-width: min(100%, 340px);
+  margin: 0 auto 32px;
   padding: 10px 10px 36px;
   background: $card;
   box-shadow: 0 6px 20px rgba($ink, 0.15);
   transform: rotate(-1.5deg);
+
+  @include breakpoint-md {
+    max-width: none;
+    margin: 8px 0 0;
+    // Stays in view while a long story scrolls past
+    position: sticky;
+    top: calc(#{$defaultNavHeight} + 24px);
+  }
+}
+
+.text {
+  min-width: 0;
 }
