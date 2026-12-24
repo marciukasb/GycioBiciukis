@@ -1,5 +1,6 @@
 // A post as one full-width row: small photo, a few lines of summary
 .wide {
+  position: relative;
   display: grid;
   grid-template-columns: 96px 1fr;
   align-items: start;
@@ -8,6 +9,11 @@
   background: $card;
   box-shadow: 0 4px 20px rgba($ink, 0.1);
   border-radius: 4px;
+  transition: box-shadow 0.15s;
+
+  &:hover {
+    box-shadow: 0 6px 28px rgba($ink, 0.18);
+  }
 
   @include breakpoint-md {
     grid-template-columns: 200px 1fr;

@@ -1,4 +1,5 @@
 .teaser {
+  position: relative;
   margin-bottom: 48px;
   display: flex;
   align-items: center;
@@ -6,6 +7,11 @@
   padding: 20px;
   border-radius: 20px;
   background: darken($paper, 6%);
+  transition: background 0.15s;
+
+  &:hover {
+    background: darken($paper, 9%);
+  }
 
   h2 {
     margin-bottom: 4px;

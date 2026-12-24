@@ -9,19 +9,19 @@ const WidePostCard = ({ post }: { post: BlogPost }) => {
   return (
     <article className={`${styles.wide} ${post.thumbnail ? "" : styles.wideNoImage}`}>
       {post.thumbnail && (
-        <Link href={href} className={styles.wide__image} tabIndex={-1}>
-          <Image src={post.thumbnail} alt={post.title} fill sizes="(min-width: 920px) 200px, 96px" />
-        </Link>
+        <div className={styles.wide__image}>
+          <Image src={post.thumbnail} alt="" fill sizes="(min-width: 920px) 200px, 96px" />
+        </div>
       )}
       <div className={styles.wide__body}>
         <h3 className={styles.wide__title}>
-          <Link href={href}>{post.title}</Link>
+          <Link href={href} className="cardLink">{post.title}</Link>
         </h3>
         {post.summary && <p className={styles.wide__summary}>{post.summary}</p>}
         <PostMeta post={post} />
-        <Link href={href} className={styles.wide__more}>
+        <span className={styles.wide__more} aria-hidden="true">
           Skaityti →
-        </Link>
+        </span>
       </div>
     </article>
   );

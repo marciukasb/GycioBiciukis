@@ -9,13 +9,13 @@ const PostCard = ({ post }: { post: BlogPost }) => {
   return (
     <article className={styles.card}>
       {post.thumbnail && (
-        <Link href={href} className={styles.card__image} tabIndex={-1}>
-          <Image src={post.thumbnail} alt={post.title} fill sizes="(min-width: 920px) 300px, 100vw" />
-        </Link>
+        <div className={styles.card__image}>
+          <Image src={post.thumbnail} alt="" fill sizes="(min-width: 920px) 300px, 100vw" />
+        </div>
       )}
       <div className={styles.card__body}>
         <h3 className={styles.card__title}>
-          <Link href={href}>{post.title}</Link>
+          <Link href={href} className="cardLink">{post.title}</Link>
         </h3>
         {!post.thumbnail && post.summary && <p className={styles.card__summary}>{post.summary}</p>}
         <PostMeta post={post} />
