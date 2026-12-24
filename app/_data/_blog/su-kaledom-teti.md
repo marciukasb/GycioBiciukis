@@ -5,7 +5,7 @@ photos:
   - /images/irasas-2026-12-23-4-66yj.jpg
   - /images/irasas-2026-12-23-6-yd01.jpg
 title: Su Kalėdom, tėti
-summary: Kodėl atsirado ši svetainė - ir kodėl mes labai laukiam tavo įrašų
+summary: Kaip atsirado ši svetainė ir kodėl mes labai laukiame tavo įrašų
 topic: Žinios
 ---
 
