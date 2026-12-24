@@ -4,7 +4,6 @@ import Navigation from "@/app/_components/Navigation/Navigation";
 import Footer from "@/app/_components/Footer/Footer";
 import Newsletter from "@/app/_components/Newsletter/Newsletter";
 import { SITE_NAME, SITE_URL } from "@/app/_data/site";
-import { BASE_PATH } from "@/app/utils/assetPath";
 
 // Fraunces and Caveat were dropped: they draw ū/Ū/Ė incorrectly
 const hind = Hind({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"] });
@@ -13,8 +12,8 @@ export const metadata = {
   alternates: {
     types: { "application/rss+xml": [{ url: "/rss.xml", title: SITE_NAME }] },
   },
-  // Keep the GitHub Pages preview out of search results until the real site launches
-  ...(BASE_PATH && { robots: { index: false, follow: false } }),
+  // A family site: keep every page out of search results (also robots.txt and an X-Robots-Tag header in .htaccess)
+  robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false, noimageindex: true } },
 };
 
 const patrickHand = Patrick_Hand_SC({ subsets: ["latin", "latin-ext"], weight: "400", variable: "--font-lettering" });
