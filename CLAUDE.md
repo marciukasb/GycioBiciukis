@@ -37,7 +37,7 @@ npm run lint
 - "Workshop journal" look: warm paper and honey colours, never pure white or black, photos as scrapbook prints, mobile first.
 - The site must never look empty or sad with 0, 1 or many posts: every list needs a friendly empty state.
 - Not a shop: no prices, ordering, contact form or contact details.
-- Kept out of search engines on purpose (owner's wish, 2026-12-24): `public/robots.txt` disallows everything, every page has a noindex meta tag (`app/layout.tsx`), and `public/.htaccess` sends `X-Robots-Tag`. Don't add a sitemap or remove these.
+- Kept out of search engines on purpose (owner's wish, 2026-12-24): `public/robots.txt` lets search engines crawl (so they see the noindex and drop old pages) but blocks AI crawlers, every page has a noindex meta tag (`app/layout.tsx`), and `public/.htaccess` sends `X-Robots-Tag`. Don't add a sitemap or remove these.
 
 ## ⚠️ Deploys
 
