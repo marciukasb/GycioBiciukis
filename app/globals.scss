@@ -25,6 +25,22 @@ a {
   text-decoration: none;
 }
 
+// A card's one link stretches over the whole card (the card needs position: relative)
+.cardLink::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.cardLink:focus-visible {
+  outline: none;
+
+  &::after {
+    outline: 3px solid $amber;
+    outline-offset: 2px;
+  }
+}
+
 img {
   max-width: 100%;
 }

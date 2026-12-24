@@ -15,11 +15,13 @@ const StoryTeaser = ({ title, photo }: { title: string; photo: string }) => {
         )}
       </div>
       <div>
-        <h2>{title}</h2>
+        <h2>
+          <Link href="/apie" className="cardLink">{title}</Link>
+        </h2>
         <p>Dovana, kuri užpildė kiekvieną laisvą minutę…</p>
-        <Link href="/apie" className={styles.teaser__link}>
+        <span className={styles.teaser__link} aria-hidden="true">
           Skaityti →
-        </Link>
+        </span>
       </div>
     </section>
   );
