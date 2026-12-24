@@ -3,10 +3,10 @@ title: Kaip viskas prasidėjo
 photo: /images/kaip-viskas-prasidejo-1-abfo.jpg
 ---
 
-Kai baigėme kartu statyti namą, liko tuštuma, kurios niekas nemokėjo užpildyti. Tada atsirado bitės - ir nuo tos dienos jos užėmė kiekvieną laisvą minutę.
+Kai baigėme statyti namą, liko tuštuma, kurios niekaip nepavykdavo užpildyti. Tada dukrai gimė geniali idėja - bitės! Ir štai nuo tos dienos jos užima kiekvieną laisvą Gyčio minutę.
 
-Avilius Gytis kala pats, pagal savo sugalvotą brėžinį ir šablonus. Žiemą dirbtuvėse gimsta nauji aviliai, pavasarį laukia gaudyklės spiečiams, o beveik kas rytą jis važiuoja aplankyti bičių. Medus, vaškas ir visa kita, ką bitės pagamina, - viskas iš ten.
+Avilius Gytis gamina pats, pagal savo sugalvotą brėžinį ir šablonus. Žiemą dirbtuvėse gimsta nauji aviliai, o pavasarį viskas po truputį atgimsta, ruošiamasi medunešiui ir kas rytą  keliaujama aplankyti bičių. Medus, vaškas ir visa kita, ką bitės pagamina - viskas iš kelių bitynų.
 
-Čia jis dalinsis tuo, ką pastatė, ko išmoko ir kas tuo metu vyksta bityne.
+Čia Gytis dalinsis tuo, ką pastatė, ko išmoko ir kas tuo metu vyksta bityne.
 
-*Šią svetainę jam padovanojome - kad jo darbai būtų matomi ne tik dirbtuvėse.*
+*Šią svetainę jam padovanojo Gyčio vaikai, kad jo darbai būtų matomi ne tik dirbtuvėse.*
